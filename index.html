@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ambiente y Sustentabilidad</title>
+    <style>
+        body 
+{
+    font-family: 'Arial';
+    background-color: #f0f8f5;
+    color: #333;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+        section { display: none; }
+        section.active { display: block; }
+        header img 
+        {
+            position: absolute;
+            top: 50px;
+            height: 100px;
+        }
+        .logo-uanl 
+        {
+            left: 30px;
+        }
+        .logo-fime 
+        {
+            right: 30px;
+        }
+header 
+{
+    background: linear-gradient(135deg, #05d45c, #02a84f);
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+}
+nav 
+{
+    background-color: #02a84f;
+    padding: 0.7em 0;
+    position: center;
+    top: 0;
+    z-index: 1000;
+}
+nav ul 
+{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+nav ul li 
+{
+    margin: 0 25px;
+}
+nav ul li a 
+{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s, transform 0.2s;
+}
+nav ul li a:hover 
+{
+    color: #ffe;
+    text-decoration: underline;
+    transform: scale(1.1);
+}
+main 
+{
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 0 15px;
+}
+section 
+{
+    background-color: white;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+h2 
+{
+
+    text-align: center;
+    color: #05d45c;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #05d45c;
+    padding-bottom: 15px;
+}
+h3 
+{
+    color: #02a84f;
+    margin-bottom: 16px;
+}
+ul 
+{
+    padding-left: 20px;
+}
+ul li
+{
+    margin-bottom: 10px;
+}
+.volver 
+{
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 15px;
+    background: #05d45c;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+.volver:hover 
+{
+    background: #028c3a;
+    transform: scale(1.05);
+}
+footer 
+{
+    text-align: center;
+    background-color: #02a84f;
+    color: white;
+    padding: 10px 0;
+    font-size: 0.9em;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+    </style>
+</head>
+<body>
+    <header id="top">
+        <img src="uanl.png" alt="Logo UANL" class="logo-uanl">
+        <img src="fime.png" alt="Logo FIME" class="logo-fime">
+        <h1>Ambiente y Sustentabilidad</h1>
+        <p>Erick Alejandro Bernal Pérez - 1957371</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#" onclick="mostrarSeccion('unidad1')">Unidad 1</a></li>
+            <li><a href="#" onclick="mostrarSeccion('unidad2')">Unidad 2</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="unidad1" class="active">
+            <h2>Unidad 1: Principios básicos de la naturaleza</h2>
+            <h3>Subtemas</h3>
+            <ul>
+                <li><a href="#" onclick="mostrarSeccion('cap1')">Capítulo 1: El planeta Tierra como ecosistema</a></li>
+                <li><a href="#" onclick="mostrarSeccion('cap2')">Capítulo 2: Flujo de energía y Flujos biogeoquímicos</a></li>
+                <li><a href="#" onclick="mostrarSeccion('cap3')">Capítulo 3: Rol de los seres vivos en los ecosistemas</a></li>
+            </ul>
+        </section>
+        <section id="unidad2">
+            <h2>Unidad 2: Principios de sustentabilidad</h2>
+            <h3>Subtemas</h3>
+            <ul>
+                <li><a href="#" onclick="mostrarSeccion('cap4')">Capítulo 4: La Agenda 21</a></li>
+                <li><a href="#" onclick="mostrarSeccion('cap5')">Capítulo 5: La Declaración del Milenio</a></li>
+                <li><a href="#" onclick="mostrarSeccion('cap6')">Capítulo 6: El desarrollo sustentable</a></li>
+                <li><a href="#" onclick="mostrarSeccion('cap7')">Capítulo 7: Participación social e institucional en el desarrollo sustentable</a></li>
+                <li><a href="#" onclick="mostrarSeccion('cap8')">Capítulo 8: La economía y el Ambiente</a></li>
+            </ul>
+        </section>
+        <section id="cap1">
+            <h3>Capítulo 1: El planeta Tierra como ecosistema</h3>
+            <p><strong>1.1 ¿Qué es el planeta Tierra?</strong></p>
+            <p>Se establece que la tierra es un ecosistema o sistema viviente caracterizado por ser finito, en homeostasis y sustentable.</p>
+            <p>
+            </p>
+            <p><strong>1.1.1 La tierra es un sistema viviente</strong></p>
+            <p>La Tierra, tambien llamada Gaia, es un sistema viviente o ecosistema, se define por la interracción de los ecosistemas acuaticos y terrestres que la integran y que al evolucionar mediante procesos bioticos y abioticos se determinan las condiciones de inicio de vida.</p>
+            <p>
+            </p>
+            <p><strong>1.1.2 La tierra es finita en espacio, recursos y sustentabilidad.</strong></p>
+            <p>Es finita en tamaño 12,756.3 km de diametro, y en espacio, así como sus recursos solo están disponibles para el hombre.</p>
+            <p>También es llamada planeta azul, por su color caracteristico de su superficie, cubierta por el 70% por la hidrosfera (1,300 millones de km3 de agua) donde el 98% es agua salada y el 2% compuesto por glaciares y partes altas de ,ontañas es agua dulce que incluso llega a ser inalcanzable para el ser humano</p>
+            <p>Los recursos son finitos en disponibilidad y accesibilidad, así como existen recursos permanentes como la energía y materia, tambien existen no renovables como el carbón y petroleo, y estos forman una tasa inferior de degradación o destrucción</p>
+            <p>Los recursos renovables son aquellos que se generan y conservan por medio de procesos en los diferentes ciclos de vida como oxigeno,m agua, carbono, y seres vivos.Aunque estos recursos pueden convertirse en factores limitantes debido a las tasas de consumo y contaminación que rebasan la tasa de ciclado por el cual se conservan</p>
+            <p>La atmosfera, nuestra capa gaseosa, tambien es finita, esta tiene un espesor de 90 a 100 km, el ozono ocupa el .00006% de los gases atmosfericos, mientras que el oxigeno ocupa el 95% encontrado en la toposfera.</p>
+            <p>
+            </p>
+            <p><strong>1.1.3 La tierra está en equilibrio y homeostasis</strong></p>
+            <p>Su sistema se autorregula, para mantener equilibrio de condiciones de vida como lo son la temperatura, composicion atmosferica y salinidad del oseano</p>
+            <p>Nunca son constantes sus condiciones, si no que dependen de hora a dia, de temporada a temporada y de año a año, por lo que el ecosistema se mantendra en equilibrio constante y estable para mantener la homeostasis para funcionar en un rango de condiciones y tolerancia</p>
+            <p>La naturaleza tiende a desestabilizar ecosistemas via competencia intraespecifica por espacio y recursos, por lo que los ecosistemas tienden a desarrollar mecanismos de inercia o resilencia y tolerancia para resistir</p>
+            <p>La diversidad de especies mantiene estabilidad del ecosistema e incrementa su resilencia y de esta manera puede mantener equilibrio</p>
+            <p>
+            </p>
+            <p><strong>1.2 Estructura y funcionamiento de la tierra</strong></p>
+            <p>Se establece que la tierra es un sistema constituido por dos subsistemas, el fisico o ecosfera y el biologico</p>
+            <p><strong>1.2.1 Subsistema fisico</strong></p>
+            <p>Se integra por la atmosfera e hidrosfera, la atmosfera es la capa de gases que envuelve la tierra y se compone de nitrogeno en 78% y oxigeno en 21% con dioxido de carbono en .033%</p>
+            <p>La atmosfera recubre la tierra, sin ella la temperatura subiría hasta 75°C por el día y 130°C bajo cero en la noche, la protege de la radiación solar que daña a los seres vivos</p>
+            <p>Las variaciones atmosfericas o fenomenos metereologicos ocurren en la parte baja de la atmosfera conocida como toposfera y redistribuyen el calor y gases de enfecto invernadero</p>
+            <p>La hidrosfera es el agua en estado liquido que recubre la tierra, integrada a los mares, oceanos, rios, etc. Elm agua es el elemento esencial para la vida y constituyente de todo organismo vivo</p>
+            <p>El suelo es uno de los 4 recursos naturales mas preciados, pues integra otras partes del ecosistema y provee un medio para las plantas así como para el humano y otros seres vivos de disponer alimento. Este ayuda a filtrar el agua y ocurre el proceso de desconposicion, almacena calor e intercambia gases</p>
+            <p>
+            </p>
+            <p><strong>1.2.2 Subsistema biologico</strong></p>
+            <p>Esta integrado a organismos productores y consumidores, asi como desintegradores</p>
+            <p>Las interacciones y procesos bioticos y abioticos ocurren entre los dos subsistemas llamado biosfera. Asimismo ocurren intercambios de gases conocidos como ciclos biogeoquimicos que tienen su fase ambiental donde el elemento quimico esta en forma inorganica como suelo agua y aire, asi como su fase organica en forma de seres vivos</p>
+            <p>
+            </p>
+            <a href="#" class="volver" onclick="mostrarSeccion('unidad1')">Volver a Unidad 1</a>
+        </section>
+        <section id="cap2">
+            <h2>Capítulo 2: Flujo de energía y Flujos biogeoquímicos</h2>
+            <p>El tercer principio básico de la Tierra establece que es un sistema abierto respecto al flujo de energía, pues el Sol no solo es el centro gravitacional del sistema, sino que determina este flujo energético.</p>
+            <p><strong>2.1 Flujo de energía en la Tierra</strong></p>
+            <p><strong>2.1.1 Equilibrio energético de la Tierra</strong></p>
+            <p>La Tierra mantiene un equilibrio energético mediante la entrada de energía solar y la salida de energía térmica hacia el espacio. Este balance regula la temperatura promedio del planeta y permite la vida. La radiación solar absorbida se transforma en calor, mientras que la atmósfera, los océanos y la superficie terrestre redistribuyen esta energía para mantener condiciones estables en diferentes regiones.</p>
+            <p><strong>2.1.2 Pirámides ecológicas</strong></p>
+            <p>Las pirámides ecológicas representan la distribución de energía, biomasa y número de organismos en los distintos niveles tróficos de un ecosistema: productores, consumidores primarios, secundarios y terciarios. Cada nivel pierde energía en forma de calor debido a la respiración y otros procesos, lo que limita la cantidad de niveles tróficos y la biomasa disponible.</p>
+            <p><strong>2.2 Ciclos biogeoquímicos</strong></p>
+            <p>Los ciclos biogeoquímicos son procesos mediante los cuales los elementos químicos esenciales se reciclan entre los seres vivos y el ambiente, asegurando la disponibilidad de nutrientes en los ecosistemas.</p>
+            <p><strong>2.2.1 Ciclo de la materia</strong></p>
+            <p>La materia se mueve a través de los ecosistemas mediante procesos como la fotosíntesis, la respiración, la descomposición y la sedimentación. Esto permite que los nutrientes como carbono, nitrógeno, fósforo y azufre se mantengan disponibles en diferentes formas químicas tanto para organismos como para el medio ambiente.</p>
+            <p><strong>2.2.2 Ciclos gaseosos</strong></p>
+            <p>Los ciclos gaseosos implican el movimiento de gases esenciales a través de la atmósfera, hidrosfera y biosfera. Entre los principales se encuentran:</p>
+            <ul>
+                <li><strong>Ciclo del carbono:</strong> Intercambio de CO₂ entre atmósfera, océanos, suelo y organismos vivos.</li>
+                <li><strong>Ciclo del nitrógeno:</strong> Conversión de nitrógeno atmosférico en formas utilizables por los organismos y retorno al ambiente.</li>
+                <li><strong>Ciclo del oxígeno:</strong> Producción mediante fotosíntesis y consumo mediante respiración y descomposición.</li>
+                <li><strong>Ciclo del fósforo:</strong> Aunque es mayormente sedimentario, participa en la formación de ATP y componentes celulares.</li>
+                <li><strong>Ciclo del azufre:</strong> Movimiento entre la atmósfera, rocas, agua y organismos vivos, fundamental para proteínas y enzimas.</li>
+            </ul>
+            <p><strong>2.3 Regla de sustentabilidad</strong></p>
+            <p>La regla de sustentabilidad establece que el uso de los recursos naturales debe realizarse sin comprometer la capacidad de las futuras generaciones para satisfacer sus propias necesidades. Esto implica equilibrar la explotación de recursos renovables y no renovables, proteger la biodiversidad y mantener la resiliencia de los ecosistemas frente a cambios ambientales.</p>
+            <a href="#" class="volver" onclick="mostrarSeccion('unidad1')">Volver a Unidad 1</a>
+        </section>
+        <section id="cap3">
+    <h2>Capítulo 3: Rol de los seres vivos en los ecosistemas</h2>
+    <p>El quinto principio de la naturaleza define la función de los seres vivos, que al interactuar con su entorno físico mantienen la estabilidad del planeta y las condiciones necesarias para la vida.</p>
+
+    <p><strong>3.1 Origen de la vida</strong></p>
+
+    <p><strong>3.1.1 Evolución del planeta Tierra</strong></p>
+    <p>La Tierra se formó hace aproximadamente 4.6 mil millones de años a partir de la acumulación de polvo y gases en el sistema solar primitivo. A lo largo de su evolución, la atmósfera, los océanos y la corteza terrestre se transformaron, creando las condiciones necesarias para el surgimiento de la vida.</p>
+
+    <p><strong>3.1.2 Evolución de los seres vivos y su impacto en la Tierra</strong></p>
+    <p>Los primeros organismos unicelulares modificaron la composición de la atmósfera mediante la fotosíntesis, aumentando el oxígeno y permitiendo la evolución de formas de vida más complejas. La diversidad de los seres vivos ha transformado los suelos, el agua y la atmósfera, regulando ciclos biogeoquímicos y manteniendo la estabilidad del planeta.</p>
+
+    <p><strong>3.2 Productos y servicios fundamentales de los ecosistemas</strong></p>
+    <p>Los ecosistemas proporcionan bienes y servicios esenciales para la vida humana y la biodiversidad, tales como:</p>
+    <ul>
+        <li>Producción de alimentos, agua y madera.</li>
+        <li>Regulación del clima y purificación del aire y agua.</li>
+        <li>Mantenimiento de la biodiversidad y control de plagas.</li>
+        <li>Servicios culturales, recreativos y estéticos.</li>
+    </ul>
+
+    <p><strong>3.3 Factor limitante y capacidad de carga</strong></p>
+    <p>Los factores limitantes son aquellos elementos ambientales que restringen el crecimiento, reproducción o distribución de una especie. La capacidad de carga es el número máximo de individuos que un ecosistema puede soportar de manera sostenible.</p>
+
+    <p><strong>3.3.1 Factor ecológico y rango de tolerancia</strong></p>
+    <p>Los factores ecológicos incluyen cualquier condición del ambiente que influye en los seres vivos, como temperatura, disponibilidad de agua y nutrientes. El rango de tolerancia indica los límites en los cuales una especie puede sobrevivir, crecer y reproducirse.</p>
+
+    <p><strong>3.3.2 Ley del mínimo y ley de tolerancia</strong></p>
+    <p>La Ley del Mínimo establece que el factor más escaso limita el crecimiento de una especie. La Ley de Tolerancia indica que cada organismo tiene un rango óptimo de condiciones ambientales, fuera del cual su supervivencia se ve comprometida.</p>
+
+    <p><strong>3.4 Factores determinantes en los ecosistemas</strong></p>
+    <p>Los ecosistemas están determinados por diversos factores físicos y biológicos que influyen en la distribución y dinámica de las especies:</p>
+    <ul>
+        <li>Temperatura: afecta el metabolismo y la actividad de los organismos.</li>
+        <li>Latitud: determina la intensidad de radiación solar y la duración del día.</li>
+        <li>Altitud: modifica la presión atmosférica, temperatura y disponibilidad de oxígeno.</li>
+        <li>Clima: combinación de temperatura, precipitación, humedad y vientos que define los tipos de ecosistemas.</li>
+        <li>Suelo y composición química: afectan la disponibilidad de nutrientes.</li>
+        <li>Disponibilidad de agua y luz: esenciales para la fotosíntesis y la vida acuática y terrestre.</li>
+    </ul>
+    <a href="#" class="volver" onclick="mostrarSeccion('unidad1')">Volver a Unidad 1</a>
+</section>
+        <section id="cap4">
+    <h2>Capítulo 4: La Agenda 21</h2>
+    <p>Barbara Ward mencionó "Vivimos en una sola Tierra" para hacer conciencia sobre los efectos negativos, graves amenazas y fenómenos como lluvia ácida, calentamiento global, gases de efecto invernadero, destrucción de bosques y pérdida de especies. Por lo que se realizó la propuesta de la Agenda 21 con el fin de solucionar estas problemáticas.</p>
+    <p><strong>4.2 Antecedentes de la Agenda 21</strong></p>
+    <p>La Agenda 21 surge de la Conferencia de las Naciones Unidas sobre Medio Ambiente y Desarrollo, realizada en Río de Janeiro en 1992. Está basada en principios de desarrollo sostenible y busca guiar a gobiernos, organizaciones y comunidades hacia un manejo responsable de los recursos naturales, la protección ambiental y la equidad social. Sus antecedentes incluyen acuerdos y conferencias internacionales previas sobre medio ambiente, desarrollo sostenible y cooperación global, como la Conferencia de Estocolmo (1972) y el Informe Brundtland (1987).</p>
+    <a href="#" class="volver" onclick="mostrarSeccion('unidad2')">Volver a Unidad 2</a>
+</section>
+        <section id="cap5">
+            <h2>Capítulo 5: La Declaración del Milenio</h2>
+            <p>Es una confirmación del compromiso que han sumado las naciones para continuar considerando la Agenda 21. Fue aprovada en la cumbre del milenio entre el 6 y 8 de septiembre del 2000 en la que participaron 191 paises</p>
+            <p>
+                <ol>
+                    <li>Erradicar la pobreza extrema y hambre</li>
+                    <li>Lograr la enseñanza primaria </li>
+                    <li>Promover la igualdad entre generos y autonomia de la mujer</li>
+                    <li>Reducir la inmortalidad infantil</li>
+                    <li>Mejorar la salud materna</li>
+                    <li>Combatir el VIH/SIDA, el paludismo y otras enfermedades</li>
+                    <li>Garantizar la sostenibilidad del medio ambiente</li>
+                    <li>Fomentar una asociacion mundial para el desarrollo</li>
+                </ol>
+           <p><strong>5.2 Indicadores sobresalientes del documento</strong></p>
+    <p>Los indicadores sobresalientes permiten medir el cumplimiento de los objetivos y evaluar avances en los distintos ámbitos:</p>
+    <ul>
+        <li>Objetivo 1: Erradicar pobreza extrema y hambre. Su objetivo es reducir para el año 2015 el porcentaje de habitantes cuyos ingresos sean inferiores a 1 dolar</li>
+        <li>Objetivo 2: Lograr la enseñanza primaria universal. Su meta es alcanzar el acceso a primaria al año 2015</li>
+        <li>Objetivo 3: Promover la igualdad de generos y autonomia de la mujer. Su meta es eliminar las desigualdades de generos en enseñanza primaria y secundaria preferentemente al año 2005</li>
+    </ul>
+    <a href="#" class="volver" onclick="mostrarSeccion('unidad2')">Volver a Unidad 2</a>
+</section>
+        <section id="cap6">
+    <h2>Capítulo 6: El desarrollo sustentable</h2>
+    <p>Las formas de organización social han impactado el uso de recursos naturales y, por consiguiente, al ambiente de forma extensiva. La actividad humana ha provocado tales alteraciones que incluso ya son imposibles de revertir.</p>
+    <p><strong>6.1 Introducción al desarrollo sustentable</strong></p>
+    <p>El desarrollo sustentable busca satisfacer las necesidades del presente sin comprometer la capacidad de las futuras generaciones para satisfacer sus propias necesidades. Implica evaluar los niveles de alteración ambiental generados por la actividad humana y promover un equilibrio entre desarrollo y conservación de los ecosistemas.</p>
+    <p><strong>6.2 Desarrollo sustentable o sostenible</strong></p>
+    <p>Se considera sostenible cuando integra cuatro dimensiones:</p>
+    <ul>
+        <li>Dimensión humana: mejora de calidad de vida, educación y bienestar social.</li>
+        <li>Dimensión económica: uso eficiente de recursos y crecimiento económico equilibrado.</li>
+        <li>Dimensión ambiental: conservación de ecosistemas y recursos naturales.</li>
+        <li>Dimensión tecnológica: innovación para minimizar impactos ambientales y optimizar procesos productivos.</li>
+    </ul>
+    <p><strong>6.3 Indicadores de sustentabilidad</strong></p>
+    <p>Los indicadores permiten medir el progreso hacia un desarrollo sostenible, incluyendo aspectos como consumo de recursos, emisiones contaminantes, biodiversidad, eficiencia energética y bienestar social.</p>
+    <p><strong>6.4 Criterios de sustentabilidad</strong></p>
+    <ul>
+        <li>Uso eficiente y responsable de recursos naturales.</li>
+        <li>Protección de la biodiversidad y los ecosistemas.</li>
+        <li>Equidad social y económica.</li>
+        <li>Integración de tecnología limpia y procesos de innovación ambiental.</li>
+    </ul>
+    <p><strong>6.5 Parámetros de desempeño ambiental</strong></p>
+    <p>Se evalúan mediante tres componentes principales:</p>
+    <ul>
+        <li>Presión: impactos generados por actividades humanas, como contaminación y explotación de recursos.</li>
+        <li>Estado: condición del medio ambiente y los recursos naturales.</li>
+        <li>Respuesta: medidas adoptadas para mitigar impactos y mejorar la gestión ambiental.</li>
+    </ul>
+    <p><strong>6.6 Desarrollo sustentable y servicios ambientales</strong></p>
+    <p>El desarrollo sustentable depende del mantenimiento de los servicios ambientales, tales como purificación de agua, polinización, control de erosión, regulación del clima y provisión de recursos naturales, los cuales permiten sostener la vida y las actividades humanas de manera equilibrada.</p>
+    <a href="#" class="volver" onclick="mostrarSeccion('unidad2')">Volver a Unidad 2</a>
+</section>
+        <section id="cap7">
+    <h2>Capítulo 7: Participación social e institucional en el desarrollo sustentable</h2>    
+    <p><strong>7.1 Introducción a las tendencias de desarrollo sustentable</strong></p>
+    <p>Las tendencias de desarrollo sustentable buscan integrar la conservación ambiental con el progreso económico y la equidad social. Implican un enfoque participativo donde la sociedad, las instituciones y los gobiernos colaboran para gestionar los recursos naturales de manera responsable, fomentando la educación ambiental, la innovación tecnológica y la adopción de políticas que promuevan la sostenibilidad a largo plazo.</p>
+    <p><strong>7.2 Participación social</strong></p>
+    <p>La participación social implica la involucración activa de ciudadanos, comunidades y organizaciones no gubernamentales en la toma de decisiones y ejecución de proyectos sustentables. Esto incluye:</p>
+    <ul>
+        <li>Educación y concientización ambiental.</li>
+        <li>Proyectos comunitarios de conservación y manejo de recursos.</li>
+        <li>Monitoreo y vigilancia de impactos ambientales.</li>
+        <li>Promoción de políticas públicas sostenibles desde la base social.</li>
+    </ul>
+    <p><strong>7.3 Participación institucional</strong></p>
+    <p>La participación institucional se refiere a la acción coordinada de gobiernos, organismos internacionales y empresas para implementar estrategias de desarrollo sustentable. Entre sus funciones destacan:</p>
+    <ul>
+        <li>Elaboración y aplicación de políticas y normativas ambientales.</li>
+        <li>Fomento de programas de investigación y desarrollo tecnológico sustentable.</li>
+        <li>Gestión de recursos y monitoreo de indicadores de sostenibilidad.</li>
+        <li>Cooperación con la sociedad civil y sector privado para proyectos ambientales.</li>
+    </ul>
+    <a href="#" class="volver" onclick="mostrarSeccion('unidad2')">Volver a Unidad 2</a>
+</section>
+        <section id="cap8">
+    <h2>Capítulo 8: La economía y el Ambiente</h2>
+    <p><strong>8.1 Introducción a la economía y el ambiente</strong></p>
+    <p>La economía y el ambiente están interrelacionados, ya que la actividad económica depende de los recursos naturales y, a su vez, las decisiones económicas afectan la calidad ambiental. La gestión sostenible busca equilibrar crecimiento económico con conservación ambiental y bienestar social, considerando los impactos directos e indirectos de la producción y el consumo.</p>
+    <p><strong>8.2 Recursos ambientales comunes</strong></p>
+    <p>Los recursos ambientales comunes son aquellos disponibles para toda la sociedad y cuya sobreexplotación puede generar degradación. Se pueden clasificar según diferentes dimensiones nacionales:</p>
+    <ul>
+        <li><strong>Dimensión física:</strong> Agua dulce, aire, suelo, minerales y recursos energéticos.</li>
+        <li><strong>Dimensión humana:</strong> Población, conocimientos, habilidades y capacidades de gestión ambiental.</li>
+        <li><strong>Dimensión institucional:</strong> Normativas, políticas públicas, instituciones y mecanismos de gobernanza ambiental.</li>
+        <li><strong>Dimensión ecológica:</strong> Ecosistemas, biodiversidad, flora y fauna, y servicios ecosistémicos.</li>
+    </ul>
+    <p><strong>8.3 Recursos económicos</strong></p>
+    <p>Los recursos económicos son bienes y servicios que tienen valor monetario y se utilizan para generar riqueza, como capital financiero, infraestructura, tecnología, mano de obra y materias primas. Su gestión adecuada permite un desarrollo sostenible sin comprometer los recursos naturales.</p>
+    <p><strong>8.4 Indicadores económicos</strong></p>
+    <p>Los indicadores económicos permiten evaluar el desempeño y sostenibilidad de la economía, incluyendo:</p>
+    <ul>
+        <li>Producto Interno Bruto (PIB).</li>
+        <li>Índice de desarrollo humano (IDH).</li>
+        <li>Indicadores de empleo y productividad.</li>
+        <li>Medición de impactos ambientales y costos asociados.</li>
+    </ul>
+    <p><strong>8.5 Instrumentos económicos</strong></p>
+    <p>Los instrumentos económicos buscan regular la actividad humana para minimizar impactos ambientales, incluyendo impuestos verdes, subsidios, mercados de permisos de emisión y costos extremos para actividades que generen daños significativos al ambiente.</p>
+    <p><strong>8.6 Análisis costo-beneficio</strong></p>
+    <p>El análisis costo-beneficio evalúa los efectos económicos y ambientales de proyectos o políticas, comparando los costos de implementación con los beneficios esperados, incluyendo la conservación de recursos, mejora de la calidad ambiental y bienestar social. Permite tomar decisiones informadas que integren sostenibilidad y desarrollo económico.</p>
+    <a href="#" class="volver" onclick="mostrarSeccion('unidad2')">Volver a Unidad 2</a>
+</section>
+    </main>
+    <script>
+        function mostrarSeccion(id) 
+        {
+            document.querySelectorAll("main section").forEach(sec => sec.classList.remove("active"));
+            document.getElementById(id).classList.add("active");
+        }
+    </script>
+</body>
+</html>
